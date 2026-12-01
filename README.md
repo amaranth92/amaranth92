@@ -9,10 +9,17 @@ I focus on backend/API development, SQL-heavy data work, legacy modernisation, d
 - **Enterprise systems**: Java/Spring development, React integration, Oracle/MSSQL/PostgreSQL, workflow and administration features.
 - **Legacy modernisation**: Contributed to moving selected .NET/C# functionality into Java while maintaining existing services.
 - **Large-data processing**: Improved 20,000–50,000 row Excel imports with Apache POI Streaming API and PostgreSQL COPY.
-- **ExifTrail**: Open-source Android/web app that turns photo EXIF/GPS metadata into chronological travel-route videos.
+
+## Independent Products
+
+- [ExifTrail](https://github.com/amaranth92/exiftrail): Local-first photo metadata and map animation tool with a web demo and Android APK.
+- [Decody](https://apps.apple.com/au/app/decody/id6772096845): AI-assisted interpretation of short dog and cat videos, with shareable subtitle results.
+- [Fierrito](https://apps.apple.com/au/app/fierrito-workout-log/id6828898749): Offline workout log with routines, progress tracking and data export.
+- [Riprova](https://apps.apple.com/au/app/riprova/id6821969350): Singing practice app with pitch-preserving playback, passage loops and recording.
 
 ## Links
 
+- [Portfolio](https://amaranth92.github.io/portfolio-town/)
 - [ExifTrail repository](https://github.com/amaranth92/exiftrail)
 - [ExifTrail demo](https://amaranth92.github.io/exiftrail/)
 - [Public project notes](https://github.com/amaranth92/portfolio-projects)
@@ -27,3 +34,4 @@ I focus on backend/API development, SQL-heavy data work, legacy modernisation, d
 - AI-assisted automation and independently shipped products
 
 Open to employer-sponsored relocation opportunities in Australia, New Zealand and Europe.
+
